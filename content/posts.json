@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "title": "What is Team Handball?",
+      "date": "2026-02-01",
+      "category": "Learn",
+      "summary": "A fast indoor sport that combines the movement of basketball with the shooting and physicality of hockey.",
+      "body": "<p><b>Team handball</b> is played 7 vs 7 (6 court players + 1 goalkeeper). You advance the ball by passing and dribbling, and you score by shooting into a 2m x 3m goal. Players can take up to 3 steps with the ball and hold it for up to 3 seconds before passing or dribbling.</p><p>It\u2019s widely played around the world and is an Olympic sport. In Milwaukee, we\u2019re building the local community through open practices, tournaments, and youth development.</p>"
+    },
+    {
+      "title": "Milwaukee finishes 4th at the Michael Lipov Memorial Cup (Chicago)",
+      "date": "2025-11-01",
+      "category": "Tournament",
+      "summary": "Competitive weekend in Chicago\u2014great matches and a strong finish.",
+      "body": "<p>We competed in the Michael Lipov Memorial Cup hosted by Chicago Inter Handball and finished 4th overall. Thanks to everyone who supported and traveled.</p>"
+    }
+  ]
+}

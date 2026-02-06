@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>About Handball — Milwaukee United Handball Club</title>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Milwaukee United Handball Club — introducing team handball in Milwaukee, WI. Practices, events, tournaments, donations, and sponsorship." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop stop-color='%2322c55e'/%3E%3Cstop offset='1' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Cpath d='M60 25c-8 4-13 10-15 18-2 7-1 15 1 25-9-7-16-13-21-19 1 13 10 23 28 30 21-7 30-19 29-34-1-9-7-16-22-20z' fill='rgba(0,0,0,.35)'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+
+</head>
+<body>
+
+<div class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <b data-club-name>Milwaukee United Handball Club</b><br/>
+          <span class="muted" style="font-size:.9rem" data-tagline>Build the game. Grow the community. Compete.</span>
+        </div>
+      </a>
+      <nav class="menu" aria-label="Primary">
+        <a href="about.html">About</a>
+        <a href="handball.html">About Handball</a>
+        <a href="events.html">Events</a>
+        <a href="news.html">News</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="donate.html">Donate</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+<section class="section">
+  <div class="container">
+    <div class="grid">
+      <div class="col-8">
+        <div class="card">
+          <div class="kicker">About the sport</div>
+          <h1 style="margin:.35rem 0 .75rem">What is Team Handball?</h1>
+          <p class="lead">
+            Team handball is a fast indoor sport played 7 vs 7, blending the movement of basketball with the shooting and physicality of hockey.
+          </p>
+
+          <div class="hr"></div>
+          <h2>How the game works (quick overview)</h2>
+          <div class="grid">
+            <div class="col-6">
+              <h3>Objective</h3>
+              <p class="muted">Score by throwing the ball into the opponent’s goal.</p>
+            </div>
+            <div class="col-6">
+              <h3>Teams</h3>
+              <p class="muted">6 court players + 1 goalkeeper on the floor.</p>
+            </div>
+            <div class="col-6">
+              <h3>Movement</h3>
+              <p class="muted">Up to 3 steps with the ball and up to 3 seconds before passing or dribbling.</p>
+            </div>
+            <div class="col-6">
+              <h3>Physical play</h3>
+              <p class="muted">Contact is part of the game, but it’s controlled and rules protect players.</p>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+          <h2>New player checklist</h2>
+          <ul class="list">
+            <li>Indoor court shoes</li>
+            <li>Water + towel</li>
+            <li>Comfortable athletic gear</li>
+            <li>Open mindset — we teach as we go</li>
+          </ul>
+
+          <div class="pills">
+            <a class="pill primary" href="events.html"><strong>Find a practice</strong> →</a>
+            <a class="pill" href="contact.html"><strong>Ask a question</strong> →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-4">
+        <div class="card">
+          <div class="badge">Want more?</div>
+          <h3>Rules + videos</h3>
+          <p class="muted">We’ll keep expanding this page with guides, clips, and beginner drills.</p>
+          <a class="btn secondary" data-facebook-href href="#" target="_blank" rel="noopener">See clips on Facebook</a>
+          <div class="hr"></div>
+          <div class="notice">
+            <b>Admin tip:</b> Add beginner-friendly posts in <code>content/posts.json</code> (category “Learn”).
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="footer">
+  <div class="container">
+    <div class="grid">
+      <div class="col-8">
+        <div class="muted">
+          © <span id="y"></span> <span data-club-name>Milwaukee United Handball Club</span> · <span class="muted">Milwaukee, WI</span>
+        </div>
+        <div class="muted" style="margin-top:8px">
+          Questions? <a data-email-href href="#"><span data-email>info@milwaukeeunitedhandball.org</span></a> · Follow us on <a data-facebook-href href="#" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <div class="col-4">
+        <div class="notice">
+          <b>Admin tip:</b> Edit <code>content/events.json</code> and <code>content/posts.json</code> to update the site.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

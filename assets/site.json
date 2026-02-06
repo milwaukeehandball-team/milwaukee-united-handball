@@ -1,0 +1,12 @@
+{
+  "club_name": "Milwaukee United Handball Club",
+  "tagline": "Build the game. Grow the community. Compete.",
+  "city": "Milwaukee, Wisconsin",
+  "email": "info@milwaukeeunitedhandball.org",
+  "instagram": "",
+  "facebook": "https://www.facebook.com/100057577475064/",
+  "donate_links": {
+    "paypal": "https://www.paypal.com/donate/?hosted_button_id=REPLACE_ME",
+    "stripe": "https://buy.stripe.com/REPLACE_ME"
+  }
+}

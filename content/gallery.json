@@ -1,0 +1,52 @@
+{
+  "albums": [
+    {
+      "title": "Tournament Weekend",
+      "date": "2025-11-01",
+      "location": "Chicago, IL",
+      "source": "facebook",
+      "notes": "Replace placeholders with your best photos from the tournament recap post(s).",
+      "photos": [
+        {
+          "src": "assets/img/gallery/placeholder-1.jpg",
+          "alt": "Milwaukee United handball action photo",
+          "caption": "Game action"
+        },
+        {
+          "src": "assets/img/gallery/placeholder-2.jpg",
+          "alt": "Team huddle",
+          "caption": "Team huddle"
+        },
+        {
+          "src": "assets/img/gallery/placeholder-3.jpg",
+          "alt": "Goalkeeper save",
+          "caption": "Goalkeeper save"
+        },
+        {
+          "src": "assets/img/gallery/placeholder-4.jpg",
+          "alt": "Post-game photo",
+          "caption": "Post-game"
+        }
+      ]
+    },
+    {
+      "title": "Open Practice",
+      "date": "2026-02-01",
+      "location": "Milwaukee, WI",
+      "source": "facebook",
+      "notes": "Practice photos: drills, newcomers, community.",
+      "photos": [
+        {
+          "src": "assets/img/gallery/placeholder-5.jpg",
+          "alt": "Warm-up drills",
+          "caption": "Warm-up"
+        },
+        {
+          "src": "assets/img/gallery/placeholder-6.jpg",
+          "alt": "Passing drill",
+          "caption": "Passing drill"
+        }
+      ]
+    }
+  ]
+}

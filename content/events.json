@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "title": "Milwaukee Handball Classic",
+      "start": "2025-04-26",
+      "end": "2025-04-27",
+      "city": "Milwaukee, WI",
+      "location": "TBD (details announced on social media)",
+      "details": "Our annual tournament weekend bringing clubs together for competitive matches and community.",
+      "cta": {
+        "label": "See announcements on Facebook",
+        "href": "https://www.facebook.com/100057577475064/"
+      }
+    },
+    {
+      "title": "Open Practice (All skill levels welcome)",
+      "start": "2026-02-01",
+      "end": "",
+      "city": "Milwaukee, WI",
+      "location": "TBD (check weekly posts)",
+      "details": "New to team handball? Come try it. We\u2019ll cover basics, drills, and scrimmage time.",
+      "cta": {
+        "label": "Get latest practice info",
+        "href": "https://www.facebook.com/100057577475064/"
+      }
+    }
+  ]
+}
